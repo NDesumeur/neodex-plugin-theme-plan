@@ -1,0 +1,9 @@
+{
+  "pluginId": "neodex.themeplan",
+  "repo": "NDesumeur/neodex-plugin-theme-plan",
+  "version": "1.0.0",
+  "sha256": "62cd7bc10f9b4935374e8e6721f4901519db0c811d852c21723922ddb5fabef4",
+  "approvedAt": "2026-11-22T19:05:25.575Z",
+  "neobase": ">=4.1.0",
+  "signature": "4zclCpKaUUOZ+S4Iurp6BAbf5rK6IEiKgKjwzwPN17r/DoeQbK5vflsVQjilD6Vnc3Ks/GRc9uHXAqGhT0EwDg=="
+}
