@@ -1,0 +1,36 @@
+{
+  "id": "neodex.themeplan",
+  "name": "Thème Plan d’architecte",
+  "version": "1.0.0",
+  "author": "NDesumeur",
+  "icon": "icon.png",
+  "neobase": ">=4.1.0",
+  "neodex": ">=3.3.9",
+  "type": "theme",
+  "compatibility": [
+    "windows",
+    "linux",
+    "android"
+  ],
+  "mobile": true,
+  "system": false,
+  "dependencies": {},
+  "sdk": "2.1.0",
+  "permissions": [],
+  "description": "Papier bleu quadrillé, traits fins en pointillés, tout en capitales. Un thème de couleurs et de cadres pour NeoDex.",
+  "category": "Thèmes",
+  "themes": [
+    {
+      "id": "plan",
+      "name": "Plan d’architecte",
+      "style": "plan",
+      "hue": 212,
+      "sat": 65,
+      "accent": "#ffffff",
+      "light": "#cfe6ff",
+      "third": "#ffd23f",
+      "lift": 3.4,
+      "about": "Papier bleu quadrillé, traits fins en pointillés, tout en capitales."
+    }
+  ]
+}
