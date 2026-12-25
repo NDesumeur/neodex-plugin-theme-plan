@@ -1,7 +1,7 @@
 {
   "id": "neodex.themeplan",
   "name": "Thème Plan d’architecte",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "author": "NDesumeur",
   "icon": "icon.png",
   "neobase": ">=4.1.0",
@@ -30,7 +30,9 @@
       "light": "#cfe6ff",
       "third": "#ffd23f",
       "lift": 3.4,
-      "about": "Papier bleu quadrillé, traits fins en pointillés, tout en capitales."
+      "about": "Papier bleu quadrillé, traits fins en pointillés, tout en capitales.",
+      "css": "plan.css",
+      "taskbar": "plan-barre.css"
     }
   ]
 }
