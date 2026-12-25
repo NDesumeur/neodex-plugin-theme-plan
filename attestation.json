@@ -1,9 +1,9 @@
 {
   "pluginId": "neodex.themeplan",
   "repo": "NDesumeur/neodex-plugin-theme-plan",
-  "version": "1.0.0",
-  "sha256": "62cd7bc10f9b4935374e8e6721f4901519db0c811d852c21723922ddb5fabef4",
-  "approvedAt": "2026-11-22T19:05:25.575Z",
+  "version": "1.1.0",
+  "sha256": "0ba48bb7897db7922fbdf686dbcc59eb1f5f51599011e238104064a0d8f5270e",
+  "approvedAt": "2026-12-25T02:28:41.808Z",
   "neobase": ">=4.1.0",
-  "signature": "4zclCpKaUUOZ+S4Iurp6BAbf5rK6IEiKgKjwzwPN17r/DoeQbK5vflsVQjilD6Vnc3Ks/GRc9uHXAqGhT0EwDg=="
+  "signature": "+l2VcgWjBZ5TDmoZm7pOQ2pttXYL6092Xu0xDp12wI82PoGtbK04DZmTL2GW3PQw7UIbIk2F2TsGkW9G8IoGCg=="
 }
